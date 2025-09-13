@@ -1,0 +1,561 @@
+<html lang="en">
+  {% load static %}
+<head>
+  <style>
+    /* Add this CSS code to your existing styles */
+    /* Add this CSS code to your existing styles */
+    .room-container {
+      margin: 0;
+      padding: 0;
+      background:  url("{% static 'imag/Resturent/Restorant.jpg' %}") center/cover no-repeat; /* Replace 'your-background-image.jpg' with the actual path to your image */
+      height: 500px;
+      width:100%;   
+      display: flex;
+      justify-content: center;
+      align-items: center; 
+      color: #fff; /* Text color on top of the image */
+      font-family: 'Arial', sans-serif; /* Choose an appropriate font */
+      text-align: center;
+  }
+  
+  h1 {
+      font-size: 3em;
+      margin: 0;
+  }
+
+  .content{
+      max-width: 800px;
+      margin: 20px auto;
+      text-align: center;
+  }
+    
+    .content h1 {
+      color: #333; /* Main heading color */
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    
+    .content p {
+      color: #666; /* Paragraph text color */
+      font-size: 1.2em;
+      line-height: 1.6;
+    }
+    
+
+footer {
+  background-color: #333;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-section {
+  flex: 1;
+  padding: 20px;
+}
+
+.footer-section h2 {
+  margin-bottom: 15px;
+  color: #e8491d; /* Accent color */
+}
+
+.footer-section p {
+  font-size: 0.9em;
+  color: #ccc;
+}
+
+.footer-section ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.footer-section a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 10px;
+  border-top: 1px solid #777;
+  color: #ccc;
+}
+
+.text-input,
+.btn {
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.text-input {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.btn {
+  background-color: red;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #333;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Add a background color to the active page link */
+li a.active {
+  background-color: #4CAF50;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.row {
+    display: flex;
+}
+
+.image-container {
+    flex: 1;
+    text-align: center;
+    margin: 20px;
+}
+
+.image-wrapper {
+    overflow: hidden; /* Ensure the image doesn't overflow the rounded container */
+    border-radius: 50%; /* Make the container round */
+    width: 200px; /* Set a fixed width for the circular container */
+    height: 200px; /* Set a fixed height for the circular container */
+    margin: 0 auto; /* Center the image */
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Maintain the aspect ratio of the image */
+    border-radius: 50%; /* Make the image round */
+}
+
+.details {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.details h2 {
+    margin-top: 0;
+}
+
+.full-details {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+
+
+
+
+.details {
+  margin-top: 10px;
+  text-align: center;
+  padding: 15px;
+  border: 2px solid #3498db; /* Border color */
+  border-radius: 10px; /* Rounded corners */
+  background-color: #f0f8ff; /* Background color */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Box shadow */
+}
+
+.details h2 {
+  margin-top: 0;
+  color: #3498db; /* Heading color */
+}
+
+.details p {
+  color: #555; /* Paragraph text color */
+  font-size: 1.2em;
+        line-height: 1.6;
+      }
+
+      button {
+        padding: 10px 20px;
+        cursor: pointer;
+        background-color: #3498db; /* Button background color */
+        color: #fff; /* Button text color */
+        border: none;
+        border-radius: 5px; /* Rounded corners */
+        transition: background-color 0.3s ease; /* Smooth color transition */
+      }
+
+      button:hover {
+        background-color: #2077b5; /* Button background color on hover */
+      }
+
+
+
+
+      
+  </style>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <!-- Designed by:LjoveX
+       It is 100% free to use-->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="description" content="Dobro dosli u najbolji kafic na svetu">
+  <meta name="keywords" content="Kafic">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.1/css/all.css" integrity="sha384-gfdkjb5BdAXd+lj+gudLWI+BXq4IuLW5IT+brZEZsLFm++aCMlF1V92rMkPaX4PP" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">     
+  <title>Jay Hotel And Restaurant - Hello</title>
+ 
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+
+  <body>
+    <header>
+      <nav id="navbar">
+      <div class="container">
+        <h1 class="logo"><a href="{% url 'index' %}">Jay Hotel And Restaurant</a></h1>
+              <ul>
+                <li><a href="{% url 'Home' %}" >Home</a></li>
+                <li><a href="{% url 'about' %}" onclick="changePage(this)">About Us</a></li>
+                <li><a href="{% url 'roomm' %}"onclick="changePage(this)">Rooms</a></li>
+                <li><a href="{% url 'images' %}"onclick="changePage(this)">images</a></li>
+                {% comment %} <li><a href="{% url 'RoomBooking' %}"onclick="changePage(this)">Room Booking</a></li> {% endcomment %}
+                <li><a href="{% url 'Restaurant' %}"class="active">Restaurant</a></li>
+                <li><a href="{% url 'contact' %}"onclick="changePage(this)">Contact Us</a></li>
+               
+                {% comment %} <li><a href="{% url 'login' %}" class="btn btn-primary"onclick="changePage(this)">Login</a></li> {% endcomment %}
+                {% comment %} <li><a href="{% url 'admin_dashboard' %}" class="navbar-brand"onclick="changePage(this)">Admin Dashboard</a></li> {% endcomment %}
+
+                
+               
+              </ul>
+            </div>
+          </nav>    
+      </header>
+      <div class="room-container">
+        <h1 style="color: black; font-weight: bold; background-color: #f0f0f0;">Our Restaurant</h1>
+
+    </div>
+    <br/>
+    <h3  style="color: blue; text-align: center; font-size: 28px; line-height: 1.5;"> Our Menu </h3>
+    <div class="content">
+      <h1>Main Content Goes Here</h1>
+    </div>
+    <br/>
+    
+ 
+    <div class="row">
+        <div class="image-container">
+            <div class="image-wrapper">
+                <img src="{% static 'imag/Resturent/Pasta.jpg' %}" >
+            </div>
+            <div class="details">
+                <h2>Pasta</h2>
+                <p>
+                Delicious pasta with homemade tomato sauce, topped with fresh basil and grated Parmesan cheese.
+                   Served on a white plate. Perfect for a cozy dinner!
+                
+                </p>   <button onclick="showDetails('details1')">Show Details</button>
+                <div id="details1" class="full-details" style="display: none;">
+                    <p>
+                        <strong>Ingredients:</strong> Pasta, tomato sauce, basil, Parmesan cheese<br>
+                        <strong>Preparation:</strong> Boil pasta, heat sauce, combine  basil and cheese.<br>
+                        <strong>Serving Size:</strong> 2 people <br>
+                        <strong>Price:</strong> 499 Ruppes</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="image-container">
+            <div class="image-wrapper">
+                <img src="{% static 'imag/Resturent/Spaghetti Bolognese.jpg' %}" >
+            </div>
+            <div class="details">
+                <h2>Spaghetti Bolognese</h2>
+                <p>
+                    Classic Italian dish with al dente spaghetti, topped with a rich Bolognese sauce made
+                    from ground beef, tomatoes, onions, and aromatic herbs. Garnished with freshly grated Parmesan cheese.
+                </p>
+                <button onclick="showDetails('details2')">Show Details</button>
+                <div id="details2" class="full-details" style="display: none;">
+                    <p>
+                        <strong>Ingredients:</strong> Spaghetti, ground beef, tomatoes, onions, garlic, oregano,
+                        basil, Parmesan cheese<br>
+                        <strong>Preparation:</strong> Cook spaghetti al dente.
+                        garnish with Parmesan .<br>
+                        <strong>Serving Size:</strong> 4 people <br>
+                        <strong>Price:</strong> 699 Ruppes</p>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="image-container">
+            <div class="image-wrapper">
+                <img src="{% static 'imag/Resturent/Gujarati Dhokla.jpg' %}" >
+            </div>
+            <div class="details">
+                <h2>Gujarati Dhokla</h2>
+                <p>
+                    Dhokla is a steamed cake made from fermented rice and chickpea flour batter.
+                    It is tempered with mustard seeds, curry leaves, and served with green chutney.
+                </p>
+                <button onclick="showDetails('details3')">Show Details</button>
+                <div id="details3" class="full-details" style="display: none;">
+                    <p>
+                        <strong>Ingredients:</strong> Rice flour, chickpea flour, yogurt, turmeric, mustard seeds, curry leaves<br>
+                        <strong>Preparation:</strong> Mix flours, ferment, steam, temper with mustard seeds and curry leaves.<br>
+                        <strong>Serving Suggestion:</strong> Serve with green chutney. <br>
+                        <strong>Price:</strong> 199 Ruppes</p>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   <br>
+
+   <div class="row">
+    <div class="image-container">
+        <div class="image-wrapper">
+            <img src="{% static 'imag/Resturent/Chole Bhature.jpg' %}" >
+        </div>
+        <div class="details">
+          <h2>Chole Bhature</h2>
+          <p>
+            Chole Bhature is a popular North Indian dish consisting of spicy chickpeas (chole) served with
+            deep-fried bread (bhature). It's a flavorful and hearty dish enjoyed across the region.
+          </p>  
+          
+          <button onclick="showDetails('details4')">Show Details</button>
+            <div id="details4" class="full-details" style="display: none;">
+              <p>
+                <strong>Ingredients:</strong> Chickpeas, spices, flour, baking powder<br>
+                <strong>Preparation:</strong> Cook chickpeas in a spicy curry, deep-fry bread.<br>
+                <strong>Serving Size:</strong> 2 people <br>
+                <strong>Price:</strong> 549 Ruppes
+              </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="image-container">
+        <div class="image-wrapper">
+            <img src="{% static 'imag/Resturent/Margherita Pizza.jpg' %}" >
+        </div>
+        <div class="details">
+          <h2>Margherita Pizza</h2>
+          <p>
+            Margherita Pizza is a classic Italian pizza topped with simple ingredients: fresh tomatoes,
+            mozzarella cheese, basil, and olive oil. It's a timeless and flavorful choice loved by many.
+          </p>
+            <button onclick="showDetails('details5')">Show Details</button>
+            <div id="details5" class="full-details" style="display: none;">
+              <p>
+                <strong>Ingredients:</strong> Pizza dough, fresh tomatoes, mozzarella cheese, basil, olive oil<br>
+                <strong>Preparation:</strong> Roll out the dough, add tomato slices and cheese, bake until golden.<br>
+                <strong>Serving Size:</strong> 2 people <br>
+                <strong>Price:</strong> 649 Ruppes
+              </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="image-container">
+        <div class="image-wrapper">
+            <img src="{% static 'imag/Resturent/Sushi.jpg' %}" >
+        </div>
+        <div class="details">
+          <h2>Sushi</h2>
+          <p>
+            Sushi is a traditional Japanese dish consisting of vinegared rice combined with various ingredients
+            such as seafood, vegetables, and occasionally tropical fruits. It's often served with soy sauce and
+            wasabi, providing a delightful mix of flavors.
+          </p>
+            <button onclick="showDetails('details6')">Show Details</button>
+            <div id="details6" class="full-details" style="display: none;">
+              <p>
+                <strong>Ingredients:</strong> Sushi rice, seafood (e.g., fish, shrimp), vegetables, nori (seaweed),
+                soy sauce, wasabi<br>
+                <strong>Preparation:</strong> Cook rice, prepare ingredients, assemble in rolls or nigiri.<br>
+                <strong>Serving Size:</strong> 2 people <br>
+                <strong>Price:</strong> 799 Ruppes
+              </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<br>
+
+<div class="row">
+  <div class="image-container">
+      <div class="image-wrapper">
+          <img src="{% static 'imag/Resturent/Dosa.jpg' %}" >
+      </div>
+      <div class="details">
+          <h2>Dosa</h2>
+          <p>
+            Dosa is a popular South Indian delicacy, loved for its crispy texture and delightful taste. Made from
+            a fermented batter of rice and urad dal, dosas are typically served with coconut chutney and tangy
+            sambar. The thin, golden-brown crepe is not only delicious but also versatile, as it can be
+            customized with various fillings or enjoyed plain. Dosa is a perfect choice for a hearty breakfast or
+            a satisfying meal.
+          </p>   <button onclick="showDetails('details7')">Show Details</button>
+          <div id="details7" class="full-details" style="display: none;">
+              <p>
+                <strong>Ingredients:</strong> Rice, urad dal, salt, water<br>
+                <strong>Preparation:</strong> Soak rice and urad dal, grind into a batter, ferment, spread on a hot
+                griddle, cook until crispy.<br>
+                <strong>Serving Suggestion:</strong> Serve hot with coconut chutney and sambar. <br>
+                <strong>Price:</strong> 299 Ruppes</p>
+          </div>
+      </div>
+  </div>
+
+  <div class="image-container">
+      <div class="image-wrapper">
+          <img src="{% static 'imag/Resturent/Paneer Delight.jpg' %}" >
+      </div>
+      <div class="details">
+          <h2>Paneer Delight</h2>
+          <p>
+            Paneer Delight is a delectable vegetarian dish featuring paneer (cottage cheese), marinated and
+            cooked to perfection. The paneer cubes are typically infused with a blend of aromatic spices and
+            herbs, creating a rich and flavorful experience. Whether grilled, sautéed, or prepared in a creamy
+            curry, this dish is a favorite among those who appreciate the creamy texture and versatility of
+            paneer. It pairs well with naan or rice, making it a wholesome and satisfying meal.
+        </p>
+          <button onclick="showDetails('details8')">Show Details</button>
+          <div id="details8" class="full-details" style="display: none;">
+              <p>
+                <strong>Ingredients:</strong> Paneer, spices, herbs, yogurt, cream (optional)<br>
+                <strong>Preparation:</strong> Marinate paneer in a mixture of spices and yogurt, cook until
+                golden.<br>
+                <strong>Serving Suggestion:</strong> Serve hot with naan or rice. <br>
+                <strong>Price:</strong> 599 Ruppes</p>
+              </p>
+          </div>
+      </div>
+  </div>
+
+  <div class="image-container">
+      <div class="image-wrapper">
+          <img src="{% static 'imag/Resturent/Australian Delight.jpg' %}" >
+      </div>
+      <div class="details">
+          <h2>Australian Delight</h2>
+          <p>
+            Experience the flavors of the land Down Under with our Australian Delight. This dish showcases
+            a fusion of Australian ingredients and culinary expertise. Enjoy a mouthwatering combination of
+            succulent meats, fresh vegetables, and unique spices that define the diverse and vibrant Australian
+            food culture. Whether it's a hearty pie, a flavorful barbecue, or a seafood sensation, our
+            Australian Delight promises a culinary journey that captures the essence of the Australian
+            gastronomic landscape.
+        </p>
+          <button onclick="showDetails('details9')">Show Details</button>
+          <div id="details9" class="full-details" style="display: none;">
+            <p>
+              <strong>Ingredients:</strong> Varied based on dish (meats, vegetables, spices)<br>
+              <strong>Preparation:</strong> Expertly crafted to highlight Australian flavors.<br>
+              <strong>Serving Suggestion:</strong> Enjoy as a standalone dish or with your favorite side. <br>
+              <strong>Price:</strong> 699 Ruppes</p>
+            </p>
+      </div>
+          </div>
+      </div>
+  </div>
+</div>
+
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section about">
+            <h2>About Us</h2>
+            <p>
+              Your company description goes here. Provide a brief overview of what your company does and its mission.
+            </p>
+          </div>
+  
+          <div class="footer-section links">
+            <h2>Quick Links</h2>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+  
+          <div class="footer-section contact-form">
+            <h2>Contact Us</h2>
+            <form action="#">
+              <input type="text" name="email" class="text-input contact-input" placeholder="Your  Name">
+              <input type="email" name="email" class="text-input contact-input" placeholder="Your email address">
+              <textarea rows="4" name="message" class="text-input contact-input" placeholder="Your message"></textarea>
+              <button type="submit" class="btn btn-big contact-btn">
+                <i class="fas fa-envelope"></i>
+                Send
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        &copy; 2023 Your Company. All rights reserved.
+      </div>
+      
+    </footer>
+    <script>
+        function showDetails(id) {
+            var details = document.getElementById(id);
+            if (details.style.display === 'none' || details.style.display === '') {
+                details.style.display = 'block';
+            } else {
+                details.style.display = 'none';
+            }
+        } 
+     
+    </script>
+   
+  </body>
+
+</html>

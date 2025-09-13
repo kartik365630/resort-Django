@@ -1,0 +1,11 @@
+<!-- book_room.html -->
+{% extends 'base.html' %}
+
+{% block content %}
+    <h2>Book a Room</h2>
+    <form method="post" action="{% url 'book_room' %}">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Submit</button>
+    </form>
+{% endblock %}

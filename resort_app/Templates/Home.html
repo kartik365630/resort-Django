@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+    {% load static %}
+<head>
+<style>
+ .info-content {
+flex: 0 0 50%; /* Adjust the width of the content column */
+color: #fff;
+}
+
+.info-content h2 {
+font-size: 2.5em;
+margin-bottom: 20px;
+}
+
+.info-content p {
+font-size: 1.2em;
+line-height: 1.6;
+margin-bottom: 20px;
+}
+
+.info-content a {
+display: inline-block;
+padding: 10px 20px;
+background-color: #e8491d; /* Accent color */
+color: #fff;
+text-decoration: none;
+border-radius: 5px;
+transition: background-color 0.3s ease;
+}
+
+.info-content a:hover {
+background-color: #333; /* Darker shade on hover */
+}
+
+
+ /* Add this CSS code to your existing styles */
+
+footer {
+background-color: #333;
+color: #fff;
+padding: 60px 0;
+}
+
+.footer-content {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+
+.footer-section {
+flex: 1;
+padding: 20px;
+}
+
+.footer-section h2 {
+margin-bottom: 15px;
+color: #e8491d; /* Accent color */
+}
+
+.footer-section p {
+font-size: 0.9em;
+color: #ccc;
+}
+
+.footer-section ul {
+list-style-type: none;
+padding: 0;
+}
+
+.footer-section a {
+text-decoration: none;
+color: #fff;
+}
+
+.footer-bottom {
+text-align: center;
+padding-top: 10px;
+border-top: 1px solid #777;
+color: #ccc;
+}
+
+.text-input,
+.btn {
+padding: 10px;
+width: 100%;
+margin-bottom: 15px;
+}
+
+.text-input {
+border: 1px solid #ccc;
+border-radius: 4px;
+}
+
+.contact-form textarea {
+resize: vertical;
+}
+
+.btn {
+background-color: #e8491d;
+color: #fff;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+}
+
+.btn:hover {
+background-color: #333;
+}
+
+      #showcase{
+       background-image: url("{% static 'imag/showcase.jpg' %}");
+   }
+        /* Global Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 15px 0;
+        }
+
+        #navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.5em;
+        }
+
+       #navbar ul {
+            list-style: none;
+            display: flex;
+        }
+
+        #navbar ul li {
+            margin-right: 20px;
+        }
+
+        #navbar a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        #navbar a.btn {
+            background-color: #e8491d;
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        #navbar a.btn:hover {
+            background-color: #333;
+        } 
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #333;
+          }
+      
+          li {
+            float: left;
+          }
+      
+          li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+          }
+      
+          /* Add a background color to the active page link */
+          li a.active {
+            background-color: #4CAF50;
+          }
+
+        /* Showcase Styles */
+        #showcase {
+            background-image: url("{% static 'imag/wallpaper.jpg' %}");
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            text-align: center;
+            padding: 100px 0;
+        }
+
+        .showcase-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .showcase-content h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .showcase-content p.lead {
+            font-size: 1.5em;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .showcase-content a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e8491d;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .showcase-content a:hover {
+            background-color: #333;
+        }
+
+        /* Index-info Section Styles */
+        #index-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 50px;
+        }
+
+        .info-img {
+            flex: 0 0 50%;
+            background-image: url("{% static 'imag/photo-1.jpg' %}");
+            background-size: cover;
+            background-position: left;
+            height: 300px;
+        }
+
+        .info-content {
+            flex: 0 0 50%;
+            color: #fff;
+            padding-left: 50px;
+        }
+
+        .info-content h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .info-content p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .info-content a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e8491d;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .info-content a:hover {
+            background-color: #333;
+        }
+
+        /* Features Section Styles */
+        #features {
+            display: flex;
+            justify-content: space-around;
+            background-color: #f4f4f4;
+            padding: 50px 0;
+        }
+
+        .box {
+            flex: 0 0 30%;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .bg-light {
+            background-color: #fff;
+        }
+
+        .bg-primary {
+            background-color: #007bff;
+            color: #fff;
+        }
+
+        .box i {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 60px 0;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .footer-section {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .footer-section h2 {
+            margin-bottom: 15px;
+            color: #e8491d;
+        }
+
+        .footer-section p {
+            font-size: 0.9em;
+            color: #ccc;
+        }
+
+        .footer-section ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .footer-section a {
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 10px;
+            border-top: 1px solid #777;
+            color: #ccc;
+        }
+
+        .text-input,
+        .btn {
+            padding: 10px;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+
+        .text-input {
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+        }
+
+        .btn {
+            background-color: #e8491d;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #333;
+        }
+    </style>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <!-- Other meta tags and links -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Dobro dosli u najbolji kafic na svetu">
+    <meta name="keywords" content="Kafic">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.1/css/all.css"
+        integrity="sha384-gfdkjb5BdAXd+lj+gudLWI+BXq4IuLW5IT+brZEZsLFm++aCMlF1V92rMkPaX4PP"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <title>JAY Hotel And Restaurant - Hello</title>
+
+</head>
+<body>
+    <header>
+     <nav id="navbar">
+        <div class="container"> 
+          <h1 class="logo"><a href="{% url 'index' %}">Jay Hotel And Restaurant</a></h1>
+                <ul>
+                    <li><a href="{% url 'Home' %}" class="active">Home</a></li>
+                    <li><a href="{% url 'about' %}" onclick="changePage(this)">About Us</a></li>
+                    <li><a href="{% url 'roomm' %}"onclick="changePage(this)">Rooms</a></li>
+                    <li><a href="{% url 'images' %}"onclick="changePage(this)">images</a></li>
+                    <li><a href="{% url 'Restaurant' %}"onclick="changePage(this)">Restaurant</a></li>
+                    {% comment %} <li><a href="{% url 'RoomBooking' %}"onclick="changePage(this)">Room Booking</a></li> {% endcomment %}
+                    <li><a href="{% url 'contact' %}"onclick="changePage(this)">Contact Us</a></li>
+                    <li><a href="{% url 'login' %}" class="btn btn-primary"onclick="changePage(this)">Login</a></li>
+                    {% comment %} <li><a href="{% url 'admin_dashboard' %}" class="navbar-brand"onclick="changePage(this)">Admin Dashboard</a></li> {% endcomment %}
+                    {% comment %} <li><a href="{% url 'logout' %}" class="navbar-brand">Logout</a></li> {% endcomment %}
+                  {% comment %} <li><a href="{% url 'register' %}" class="btn btn-primary">Signup</a></li> {% endcomment %}
+                </ul>
+               </div>
+            </nav>         
+
+         <div id="showcase">
+           <div class="container">
+               <div class="showcase-content">
+                   <h1><span class="text-primary">Enjoy</span> your stay</h1>
+                   <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio aperiam quos quisquam obcaecati illo facilis.</p>
+                   <a href="{% url 'about' %}">About our hotel</a>
+               </div>
+           </div>
+         </div>   
+    </header>
+    <section id="index-info" class="bg-dark">
+        <div class="info-img"></div>
+        <div class="info-content">
+          <h2><span class="text-primary">History</span> of out Hotel</h2>
+          <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Assumenda
+              aliquam dolor alias iste autem, quaerat magni unde accusantium qui
+              fuga placeat quidem quo pariatur, voluptatum, ea sequi? Corporis,
+              explicabo quisquam dolor placeat praesentium nesciunt mollitia quos
+              nobis natus voluptatum asperiores!
+          </p>
+          <a href="{% url 'about' %}">Read More</a>
+          {% comment %} <a href="about.html" class="btn btn-light">Read More</a> {% endcomment %}
+        </div>
+      </section>
+       <section id="features">
+           <div class="box bg-light">
+            <i class="fas fa-hotel fa-3x"></i>
+               <h3>Great Location</h3>
+               <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eveniet, officiis.</p>
+           </div>
+           <div class="box bg-primary">
+            <i class="fas fa-utensils fa-3x"></i>
+            <h3>Free Meals</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eveniet, officiis.</p>
+           </div>
+           <div class="box bg-light">
+            <i class="fas fa-dumbbell fa-3x"></i>
+            <h3>Gym</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eveniet, officiis.</p>
+           </div>
+       </section>
+       <footer>
+        <div class="container">
+          <div class="footer-content">
+            <div class="footer-section about">
+              <h2>About Us</h2>
+              <p>
+                Your company description goes here. Provide a brief overview of what your company does and its mission.
+              </p>
+            </div>
+    
+            <div class="footer-section links">
+              <h2>Quick Links</h2>
+              <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+            </div>
+    
+            <div class="footer-section contact-form">
+              <h2>Contact Us</h2>
+              <form action="#">
+                <input type="text" name="email" class="text-input contact-input" placeholder="Your  Name">
+                <input type="email" name="email" class="text-input contact-input" placeholder="Your email address">
+                <textarea rows="4" name="message" class="text-input contact-input" placeholder="Your message"></textarea>
+                <button type="submit" class="btn btn-big contact-btn">
+                  <i class="fas fa-envelope"></i>
+                  Send
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <br/>
+        <div class="footer-bottom">
+          &copy; 2023 Your Company. All rights reserved.
+        </div>
+      </footer>
+
+      <script>
+        // JavaScript function to handle page changes
+        function changePage(element) {
+          // Remove the 'active' class from all links
+          var links = document.getElementsByTagName('a');
+          for (var i = 0; i < links.length; i++) {
+            links[i].classList.remove('active');
+          }
+      
+          // Add the 'active' class to the clicked link
+          element.classList.add('active');
+        }
+      </script>
+    
+</body>
+</html>

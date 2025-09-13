@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+
+{% block title %}Login {% endblock %}
+
+{% block content %}
+<div style="width: 450px; margin: 0 auto; padding: 20px; background-color: #fff; border: 1px solid #ccc; border-radius: 8px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);">
+    <h2 style="text-align: center; color: #333;">Login</h2>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form|crispy }}
+
+        <div style="margin-top: 20px; text-align: center;">
+            <a href="{% url 'forgotpassword' %}" style="margin-top: 10px; display: block; float: left;">Forgot Password</a>
+            <a href="{% url 'reset_password' %}" style="margin-top: 10px; display: block; float: right;">Reset Password</a>
+            <div style="clear: both;"></div>
+            <br>
+            <!-- Clear the floats to prevent layout issues -->
+            <button type="submit" class="btn btn-primary">Login</button>
+            <a href="{% url 'register' %}" class="btn btn-primary">Signup</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

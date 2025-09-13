@@ -1,0 +1,21 @@
+{% extends 'base.html'%}
+
+{% block title%}
+        Add Room
+{% endblock %}
+
+{% block content %}
+
+<br>
+    <div>
+        <form method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            {{ form.as_p }}  <!-- Form field render karo -->
+            <button type="submit">Upload</button>
+        </form>
+
+    </form>
+</div>
+
+{% endblock %}
+
